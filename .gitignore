@@ -1,0 +1,31 @@
+# CMake, Visual Studio, and compiler output
+/build*/
+/out/
+/.vs/
+/CMakeUserPresets.json
+CMakeCache.txt
+CMakeFiles/
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.ipch
+*.pch
+*.exe
+*.dll
+*.lib
+*.exp
+*.user
+*.suo
+*.VC.db
+*.VC.VC.opendb
+
+# Local profiles, generated packages, and editor files
+/installer-output/
+/uploads/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+.DS_Store
+Thumbs.db
